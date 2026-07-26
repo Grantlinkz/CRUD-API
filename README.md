@@ -10,13 +10,7 @@
 
 ---
 
-## 📸 Preview
 
-> **Note:** Add a screenshot of your API in action here. You can use tools like Postman, Insomnia, or Thunder Client to capture API responses.
-
-Example screenshot location: `![API Screenshot](./screenshots/api-preview.png)`
-
----
 
 ## 🛠️ Tech Stack
 
